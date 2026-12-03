@@ -24,8 +24,6 @@ import urllib.parse
 import ssl
 from typing import Any
 
-import utils.transport
-import utils.session
 def normalize(value: Any, skip_url_host: bool) -> Any:
     if isinstance(value, str) and skip_url_host:
         return re.sub(r'https?://[^/]+', '<HOST>', value)
