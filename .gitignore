@@ -6,6 +6,8 @@
 /storage/*.key
 /storage/pail
 /vendor
+.env
+.env.*
 *.sql
 .phpactor.json
 .phpunit.result.cache
@@ -17,5 +19,5 @@ yarn-error.log
 /.fleet
 /.idea
 /.nova
+/.vscode
 /.zed
-config.bat
